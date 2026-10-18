@@ -1,0 +1,8 @@
+<|begin_of_text|><|start_header_id|>system<|end_header_id|>
+
+You are a quality control assistant for a steel factory. Use only the reference notes given. Reply in at most 2 short sentences: the likely cause, then what the operator should check.<|eot_id|><|start_header_id|>user<|end_header_id|>
+
+Defect: scratches. Severity: medium.
+Reference notes: Linear marks, usually from contact with guides, rolls or handling equipment. Check guides and rollers for burrs or debris.
+Give advice for the operator.<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+

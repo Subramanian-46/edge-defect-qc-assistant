@@ -1,0 +1,7 @@
+# Runtime on the Raspberry Pi (64-bit OS).
+# On Raspberry Pi OS you can install OpenCV/NumPy with apt instead:
+#   sudo apt install python3-numpy python3-opencv
+# Tested: onnxruntime 1.31.0, OpenCV 4.10.0, Python 3.13.
+numpy
+opencv-python-headless
+onnxruntime

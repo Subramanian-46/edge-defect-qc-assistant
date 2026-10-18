@@ -1,0 +1,10 @@
+# For training / export (Google Colab or a PC)
+torch
+torchvision
+numpy
+scikit-learn
+pillow
+opencv-python-headless
+onnx
+onnxscript
+onnxruntime

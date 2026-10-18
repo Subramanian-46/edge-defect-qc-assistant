@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+qcenv/
+.ipynb_checkpoints/
+
+# Large / licensed files: download them, do not commit them
+*.pte
+tokenizer.model
+tokenizer.bin
+llama_main
+libllama_runner.so
+*.zip
+data/
+outputs/
+
+# Local test images and run-time logs
+heldout/
+unknown/
+samples/
+logs/*.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
